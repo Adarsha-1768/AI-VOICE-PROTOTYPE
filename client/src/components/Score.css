@@ -1,0 +1,145 @@
+.score-page {
+  padding: 24px;
+}
+
+.score-header,
+.scores-panel,
+.summary-panel {
+  padding: 24px;
+}
+
+.loading-state,
+.error-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  font-size: 1.2rem;
+}
+
+.score-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.score-header h1 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  color: #2f241f;
+}
+
+.score-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+
+.score-actions button {
+  padding: 12px 18px;
+}
+
+.score-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.8fr;
+  gap: 24px;
+}
+
+.overall-band {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #352621, #6d3b28);
+  color: #fff7f2;
+}
+
+.overall-band strong {
+  font-size: 2.7rem;
+}
+
+.scores-grid,
+.checklist-review {
+  display: grid;
+  gap: 14px;
+}
+
+.score-card {
+  padding: 18px;
+  border-radius: 20px;
+  background: #fffdf8;
+  border: 1px solid rgba(124, 81, 50, 0.1);
+}
+
+.score-bar {
+  height: 14px;
+  margin: 12px 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #f0dfd0;
+}
+
+.score-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #cb5c2c, #f0a257);
+}
+
+.feedback-card {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 22px;
+  background: #fff8f1;
+}
+
+.summary-panel h2 {
+  margin-bottom: 16px;
+}
+
+.checklist-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  border-radius: 18px;
+  background: #fffdf8;
+  border: 1px solid rgba(124, 81, 50, 0.1);
+}
+
+.checklist-row span {
+  min-width: 64px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f7eadf;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.checklist-row.checked span {
+  background: #d7f0dc;
+  color: #2e6a37;
+}
+
+@media (max-width: 900px) {
+  .score-page {
+    padding: 20px;
+  }
+
+  .score-header,
+  .score-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .score-header {
+    flex-direction: column;
+  }
+
+  .score-actions {
+    justify-content: flex-start;
+  }
+}

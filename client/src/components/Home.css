@@ -1,0 +1,149 @@
+.home-page {
+  padding: 32px;
+}
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.hero-copy,
+.hero-scorecard,
+.briefing-card,
+.history-card {
+  padding: 28px;
+}
+
+.eyebrow {
+  color: #9a5b34;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero-copy h1 {
+  margin-bottom: 16px;
+  font-size: clamp(2.4rem, 5vw, 4.4rem);
+  line-height: 0.95;
+  color: #2f241f;
+}
+
+.hero-text {
+  max-width: 56ch;
+  font-size: 1.05rem;
+}
+
+.hero-scorecard ul,
+.scenario-detail ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hero-scorecard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hero-scorecard li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgba(124, 81, 50, 0.12);
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 24px;
+}
+
+.scenario-grid {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.scenario-card {
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(124, 81, 50, 0.12);
+  background: #fffdf9;
+  text-align: left;
+  cursor: pointer;
+}
+
+.scenario-card.active {
+  border-color: #cb5c2c;
+  background: linear-gradient(135deg, rgba(255, 224, 204, 0.8), rgba(255, 249, 242, 0.98));
+}
+
+.scenario-title,
+.scenario-summary {
+  display: block;
+}
+
+.scenario-title {
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #2f241f;
+}
+
+.scenario-summary {
+  color: #6d584b;
+}
+
+.scenario-detail {
+  margin-bottom: 24px;
+}
+
+.start-btn {
+  padding: 14px 22px;
+}
+
+.empty-state {
+  color: #7b675d;
+}
+
+.history-list {
+  display: grid;
+  gap: 12px;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 18px;
+  background: #fffdf8;
+  border: 1px solid rgba(124, 81, 50, 0.1);
+}
+
+.history-item p {
+  color: #7c6b60;
+}
+
+.history-metrics {
+  text-align: right;
+}
+
+.history-metrics span {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2f241f;
+}
+
+@media (max-width: 900px) {
+  .home-page {
+    padding: 20px;
+  }
+
+  .home-hero,
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+}

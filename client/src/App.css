@@ -1,0 +1,147 @@
+.app-shell {
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.panel {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 251, 245, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(124, 85, 58, 0.16);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(69, 41, 27, 0.12);
+}
+
+.digital-clock {
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  z-index: 2;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 252, 247, 0.52);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(124, 81, 50, 0.14);
+  box-shadow: 0 10px 24px rgba(69, 41, 27, 0.08);
+  color: #6f523d;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.section-kicker {
+  margin-bottom: 0.5rem;
+  color: #9a5b34;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.panel-heading.compact {
+  margin-bottom: 1rem;
+}
+
+.status-pill {
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: #ffe3ce;
+  color: #8d4f28;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.primary-btn,
+.secondary-btn,
+.start-btn,
+.mic-btn,
+.end-btn {
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.primary-btn,
+.start-btn,
+.mic-btn {
+  background: linear-gradient(135deg, #cb5c2c, #f08b48);
+  color: #fffaf4;
+  box-shadow: 0 14px 28px rgba(203, 92, 44, 0.28);
+}
+
+.secondary-btn,
+.end-btn {
+  background: #fff4eb;
+  color: #7c5132;
+  border: 1px solid rgba(124, 81, 50, 0.18);
+}
+
+.primary-btn:hover,
+.secondary-btn:hover,
+.start-btn:hover,
+.mic-btn:hover,
+.end-btn:hover {
+  transform: translateY(-1px);
+}
+
+@keyframes skyDrift {
+  from {
+    transform: scale(1) translateY(0);
+  }
+
+  to {
+    transform: scale(1.03) translateY(-1.2%);
+  }
+}
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes hillFloat {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(2%);
+  }
+}
+
+@keyframes mistMove {
+  from {
+    transform: translateX(-16%);
+  }
+
+  to {
+    transform: translateX(16%);
+  }
+}
+
+@media (max-width: 720px) {
+  .digital-clock {
+    top: 12px;
+    right: 12px;
+    font-size: 0.68rem;
+    padding: 5px 8px;
+  }
+}
